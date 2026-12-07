@@ -63,9 +63,7 @@ juego-serpiente/
 
 Diagramas elaborados a partir de las funcionalidades identificadas.
 
-![Diagrama de flujo de una partida](docs/diagramas/flujo_partida.png)
-
-![Diagrama de flujo de un ciclo de movimiento](docs/diagramas/flujo_movimiento.png)
+https://drive.google.com/drive/project/1-dJL_HMj1L7X5Y9-C0L-yFtFBAgDdBY0?usp=drive_link
 
 ## Avance inicial (Paso 1)
 
