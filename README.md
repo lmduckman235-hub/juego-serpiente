@@ -34,7 +34,7 @@ come alimentos, crece y suma puntos. La partida termina si choca con el borde o 
 
 - Lenguaje: Python 3
 - Librería gráfica: `turtle` (viene incluida con Python)
-- Editor: [escribe aquí tu editor, por ejemplo Visual Studio Code]
+- Editor: Visual Studio Code
 - Control de versiones: Git y GitHub
 
 ## Cómo ejecutarlo
