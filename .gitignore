@@ -1,0 +1,7 @@
+# Archivos que Git no debe subir
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+venv/
+.env
