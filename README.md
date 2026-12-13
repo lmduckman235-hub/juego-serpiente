@@ -63,7 +63,7 @@ juego-serpiente/
 
 Diagramas elaborados a partir de las funcionalidades identificadas.
 
-https://drive.google.com/drive/project/1-dJL_HMj1L7X5Y9-C0L-yFtFBAgDdBY0?usp=drive_link
+[https://drive.google.com/drive/project/1-dJL_HMj1L7X5Y9-C0L-yFtFBAgDdBY0?usp=drive_link](https://drive.google.com/drive/folders/125HgR8wcD_U_6hp5QCu6ur2WRNi1FSgI?usp=sharing)
 
 ## Avance inicial (Paso 1)
 
