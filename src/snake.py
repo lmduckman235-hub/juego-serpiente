@@ -2,7 +2,7 @@
 # =============================================================
 #  JUEGO DE LA SERPIENTE (SNAKE) - AVANCE INICIAL (Paso 1)
 #  Materia: Lógica de Programación - UIDE
-#  Autor: Luis Jheampier Mosquera Castillo
+#  Autor: Luis Jeamphier Mosquera Castillo
 # =============================================================
 #  En este avance: se crea la ventana, se dibuja el borde del tablero
 #  y la serpiente (por ahora una sola casilla) se mueve sola y cambia
@@ -18,7 +18,7 @@ import turtle
 # ---------- Constantes ----------
 TAM = 20        # tamaño de cada casilla, en píxeles
 LIMITE = 240    # coordenada máxima permitida (en x y en y)
-PAUSA = 0.1     # segundos entre cada movimiento
+PAUSA = 0.01     # segundos entre cada movimiento
 
 # ---------- Variables del juego ----------
 cuerpo = [(0, 0)]              # por ahora, solo la cabeza
